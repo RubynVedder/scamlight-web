@@ -1,10 +1,9 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-11-29
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-11-30
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 aio-vita.com
 albuni-24.de
 allergocover.care
 ancientcoinjournal.com
-anhaengerliebe.de
 arueci.com
 ascherslebener-holzhandel.de
 auktionshaus-reichmann.de
@@ -293,6 +292,7 @@ sissoko-keita.com
 skiwaxcare.com
 slktggph.shop
 smarthos.de
+solidewaren.com
 soniferaheim.de
 spiritprofi.com
 srcrqycw.shop
