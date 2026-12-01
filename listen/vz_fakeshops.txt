@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-11-30
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-01
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 aio-vita.com
 albuni-24.de
@@ -51,7 +51,6 @@ casualtry.de
 cemira.shop
 centraltradingshop.com
 cf-handelsshop.com
-cfbl-premiumholz.de
 cgholzhandel.de
 charentesalliance.com
 cjuuri.shop
@@ -73,9 +72,7 @@ dieameisenmaler.com
 dieameisenmaler.myshopify.com
 dm-bauhandel.de
 dtbsajsa.shop
-ebikeprofi24.de
 ebikezeit-fahrrad.de
-ebm-heimwerk.com
 edelmetalle-web.de
 eg-tradeshop.com
 einstefeg.shop
@@ -84,7 +81,6 @@ engelhardt-holzhandlung.de
 escobike.shop
 escooterweltt.de
 eshop.stonebournea.com
-falthammer-markt.com
 fb-holz.com
 fbbrennholz.de
 fbforstundbrennholzgmbh.com
@@ -104,14 +100,11 @@ fxtpi.shop
 gaborschuhe.com
 garage-autosteve.com
 garantie2ans.com
-garden-de.myshopify.com
 garmica.shop
 gartenexperte24.com
 gartenhandel-poltermann.de
 gerardusbraas.com
 gfadenoaillac.com
-giebel-motorgeraetekg.de
-global-kaufhaus.com
 gluecksgriff-wohnen-salzuflen.de
 glutbar.de
 goia-direkt.de
@@ -127,7 +120,6 @@ grondberg.de
 gruenliva.de
 halseband-technik.de
 handyheldenshop.de
-hannibalcorp.com
 hannoverebikes.de
 hanse-treuhand.com
 hanseatischercontainerservicegmbh.de
@@ -151,7 +143,6 @@ helvaron.shop
 herzstueckkueche.de
 heudorfer-fahrradladen.de
 hewil-heizung.de
-hjz-handel.de
 holz-josh.de
 holz-market.com
 holzcoins.com
@@ -162,7 +153,6 @@ holzliefernexpress.de
 holzpro24.com
 holzverkauf-lfl.shop
 homeneext.shop
-hornwald.de
 hysellia.com
 ihrbrennholz.com
 instore-fashion.de
@@ -234,6 +224,7 @@ netzpro.shop
 netzpunkt.myshopify.com
 newblue-tradingshop.com
 nicoudo.com
+nordtiva.de
 nordza.de
 numarver-muenzen.com
 nyftiwnh.shop
@@ -244,9 +235,7 @@ oko-heizung.de
 oko-spechtbrennholzgmbh.de
 okobrennstoffeforstergmbh.com
 onxouiwn.shop
-otto-retouren.de
 pagatxa.com
-paulusbrennholz.com
 pawmony.shop
 pbici.com
 pellet-werk.com
@@ -269,6 +258,7 @@ radmarkt-schaeler.de
 raumnote.de
 rautnerwert-ki.io
 rbotik.shop
+rebocas.de
 reisholz.de
 reynamobel.shop
 riedelweinglaser.de
@@ -283,7 +273,6 @@ sasstone.com
 scandiwarm.com
 scarmoda.com
 schmitz-bio-ol.de
-schnellenberger-haus.de
 schuhe.live
 scs-elektro.de
 servicehanschen-kg.com
@@ -292,15 +281,13 @@ sissoko-keita.com
 skiwaxcare.com
 slktggph.shop
 smarthos.de
-solidewaren.com
 soniferaheim.de
 spiritprofi.com
 srcrqycw.shop
 starkg.de
-steflio.com
 stg-beratung.de
 stiefelwerkstatt.shop
-store.elmleigha.com
+store.corvinexo.com
 store.elvaritaro.com
 store.kingslora.com
 store.newset.org
@@ -317,6 +304,7 @@ tc-germany.com
 teichpoint.live
 telesgo.shop
 thevintagefactory.de
+tkmatt.com
 tom-trailer.com
 touchedhome.shop
 tryhgi.shop
@@ -330,8 +318,6 @@ vanessamaishop.de
 vape-de.de
 varileoutdoors.shop
 variloshop.shop
-varzunel.com
-vdel-electromenager.com
 verlinggroup.com
 vetains.shop
 vnpsfyme.shop
@@ -348,11 +334,9 @@ werkelio.de
 werksraeder-24.de
 weteextees.com
 whndiisb.shop
-winklers-handel.de
 winzerglueck.com
 wloka-brennholz.de
 wmuwoebj.shop
-wohnelva.de
 wohnenideenalltag.com
 wolle-weinreich-muehlhausen.de
 wooud.de
