@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-01
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-04
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 aio-vita.com
 albuni-24.de
@@ -77,6 +77,7 @@ edelmetalle-web.de
 eg-tradeshop.com
 einstefeg.shop
 elektrocenters.de
+energiehofvahle.de
 engelhardt-holzhandlung.de
 escobike.shop
 escooterweltt.de
@@ -95,6 +96,7 @@ frankefahrrad.de
 frischedec.com
 frischedecke.com
 fumotde.de
+funda-mosemann.de
 fwnkeoyt.shop
 fxtpi.shop
 gaborschuhe.com
@@ -183,10 +185,10 @@ kullerpfote.store
 lanigo.de
 lanyera.com
 leagpellts.de
-legnaepellet24.it
 leisewind.com
 lidlrabatt.com
 lkwpetru-shop.com
+luxwaynordic.de
 machinery-technologyeuropeltd.de
 madegsly.com
 magiluxe-store.com
@@ -198,13 +200,9 @@ market.galeririva.com
 market.glenleigha.com
 market.stonebournea.com
 marktundmahl.de
-marnau.shop
-maschine1shop.com
 maxtono.de
 meineebike.shop
 mikarose.shop
-mimosashop.de
-minibagger360.de
 mirrorlabel.de
 mkkrcwss.shop
 mnpozxtv.shop
@@ -217,7 +215,6 @@ msihandelgmbh.de
 msw-handel.de
 mynhusnc.shop
 mytelhandys.de
-nagelein-handel.com
 ndb-shop.com
 neology-stripe.de
 netzpro.shop
@@ -240,9 +237,9 @@ pawmony.shop
 pbici.com
 pellet-werk.com
 pelletkontor.de
+pelletmarkts.de
 pellets-anhanger-premium.de
 pepestiershop.com
-peptide-shop.org
 philoro-de.to
 philoro.online
 portanol.shop
@@ -252,6 +249,7 @@ puppeace.de
 purekaffee.com
 qpgkzptk.shop
 quarvesta.shop
+ra-hartmann.org
 rad-held.com
 radfit24.com
 radmarkt-schaeler.de
@@ -259,6 +257,7 @@ raumnote.de
 rautnerwert-ki.io
 rbotik.shop
 rebocas.de
+rebocas.shop
 reisholz.de
 reynamobel.shop
 riedelweinglaser.de
@@ -269,15 +268,12 @@ rostock-scooter.de
 rudolphmaschine.de
 saia-maschinen.com
 saspromordi.com
-sasstone.com
 scandiwarm.com
 scarmoda.com
 schmitz-bio-ol.de
 schuhe.live
-scs-elektro.de
 servicehanschen-kg.com
 sicama.eu
-sissoko-keita.com
 skiwaxcare.com
 slktggph.shop
 smarthos.de
@@ -327,10 +323,13 @@ volturexa.de
 vornelaki.com
 vurida.com
 vuubdofp.shop
+waldflamma.com
 waschmaschinenanschluss.hamburg
+watch-zorlu.de
 weinlandhub.com
 weldora.de
 werkelio.de
+werksrader24.de
 werksraeder-24.de
 weteextees.com
 whndiisb.shop
@@ -339,6 +338,7 @@ wloka-brennholz.de
 wmuwoebj.shop
 wohnenideenalltag.com
 wolle-weinreich-muehlhausen.de
+woodhouse-betrieb-de.com
 wooud.de
 workco.de
 xo-solution.fr
