@@ -1,12 +1,28 @@
-# scamlight.de
+# ScamLight – Schutz vor Fake-Shops auf Android
 
-Webseite der Android-App ScamLight (Impressum, Datenschutz) und die täglich aktualisierte Liste
-`listen/vz_fakeshops.txt` (Fake-Shop-Warnungen der Verbraucherzentralen, Quelle: warnung.fakeshop-finder.de).
+## 📲 Download
+
+**[⬇ ScamLight 0.1.0 herunterladen (APK, 46 MB)](https://github.com/RubynVedder/scamlight-web/releases/download/v0.1.0/ScamLight-0.1.0.apk)** · [Alle Versionen](https://github.com/RubynVedder/scamlight-web/releases)
+
+Testversion für Android 8 oder neuer, zum direkten Installieren: Datei auf dem Handy öffnen → „Installation aus
+dieser Quelle erlauben“ → Installieren. Im Google Play Store ist ScamLight noch nicht erhältlich.
+Signatur (SHA-256): `53f7f8e0cc68cb225bb9a4f2f777ec2f6cfaa7efe15fbda1497afb5f449ad835`
+
+ScamLight zeigt beim Surfen eine einfache Ampel und warnt vor Fake-Shops und Betrugsseiten – ohne Werbung, ohne
+Tracking, ohne Konto. Mehr unter **https://scamlight.de**.
+
+---
+
+## Über dieses Repo
+Webseite der Android-App ScamLight (Impressum, Datenschutz) und die täglich aktualisierten Listen
+`listen/vz_fakeshops.txt` (Fake-Shop-Warnungen der Verbraucherzentralen, Quelle: warnung.fakeshop-finder.de) und
+`listen/hagezi_fake.txt` (Spiegel der HaGeZi-Liste „Fake“).
 
 Die Seiten werden im App-Projekt mit `python3 scripts/build_site.py ~/scamlight-web` erzeugt – hier nicht von
 Hand bearbeiten. Die Liste aktualisiert `.github/workflows/listen-aktualisieren.yml` jeden Tag automatisch.
 
 ## Quellen und Lizenzen
 - Fake-Shop-Warnungen: Verbraucherzentralen, https://warnung.fakeshop-finder.de/
+- `listen/hagezi_fake.txt`: Includes data from HaGeZi DNS Blocklists (https://github.com/hagezi/dns-blocklists), licensed under GPL-3.0 (Lizenztext: `listen/HAGEZI_LICENSE_GPL-3.0.txt`)
 - `tools/known_domains.bin`: Hash-Werte aus der Majestic Million (CC BY 3.0, https://majestic.com)
 - Kontakt: kontakt@scamlight.de · Impressum: https://scamlight.de/impressum/
