@@ -2,6 +2,12 @@
 
 🇩🇪 [Deutsche Fassung](README.md)
 
+## 🎬 Demo video
+
+[![ScamLight in action – watch the video](https://img.youtube.com/vi/aO6Eg4MKPvk/hqdefault.jpg)](https://youtu.be/aO6Eg4MKPvk)
+
+**ScamLight in action (1:53):** 5 checks, red or green – live protection in the browser and checking by screenshot with the phone held sideways: https://youtu.be/aO6Eg4MKPvk
+
 ## 📲 Download
 
 **[⬇ Download ScamLight 0.1.1 (APK, 46 MB)](https://github.com/RubynVedder/scamlight-web/releases/download/v0.1.1/ScamLight-0.1.1.apk)** · [All releases](https://github.com/RubynVedder/scamlight-web/releases)
