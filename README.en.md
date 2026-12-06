@@ -4,7 +4,7 @@
 
 ## 📲 Download
 
-**[⬇ Download ScamLight 0.1.0 (APK, 46 MB)](https://github.com/RubynVedder/scamlight-web/releases/download/v0.1.0/ScamLight-0.1.0.apk)** · [All releases](https://github.com/RubynVedder/scamlight-web/releases)
+**[⬇ Download ScamLight 0.1.1 (APK, 46 MB)](https://github.com/RubynVedder/scamlight-web/releases/download/v0.1.1/ScamLight-0.1.1.apk)** · [All releases](https://github.com/RubynVedder/scamlight-web/releases)
 
 Test version for Android 8 or newer, for direct installation: open the file on your phone → “allow installs
 from this source” → Install. ScamLight is not yet available on Google Play.
