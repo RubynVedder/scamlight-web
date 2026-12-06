@@ -1,5 +1,7 @@
 # ScamLight – Schutz vor Fake-Shops auf Android
 
+🇬🇧 [English version](README.en.md)
+
 ## 📲 Download
 
 **[⬇ ScamLight 0.1.0 herunterladen (APK, 46 MB)](https://github.com/RubynVedder/scamlight-web/releases/download/v0.1.0/ScamLight-0.1.0.apk)** · [Alle Versionen](https://github.com/RubynVedder/scamlight-web/releases)
