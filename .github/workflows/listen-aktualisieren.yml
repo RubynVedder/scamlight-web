@@ -18,12 +18,18 @@ jobs:
           python-version: "3.12"
       - name: Liste neu erzeugen
         run: python3 tools/build_vz_list.py 4 listen/vz_fakeshops.txt tools/known_domains.bin
+      - name: HaGeZi-Liste „Fake“ spiegeln (GPL-3.0, Wunsch von HaGeZi: über eigenen Server statt direkt)
+        run: |
+          curl -fsSL --retry 3 -o /tmp/hagezi.txt https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/fake-onlydomains.txt
+          # Plausibilität: mindestens 1000 Einträge, sonst alte Kopie behalten
+          if [ "$(grep -vc '^#' /tmp/hagezi.txt)" -ge 1000 ]; then cp /tmp/hagezi.txt listen/hagezi_fake.txt; else echo "HaGeZi-Liste unplausibel, behalte alte"; fi
+          curl -fsSL --retry 3 -o /tmp/gpl.txt https://www.gnu.org/licenses/gpl-3.0.txt && cp /tmp/gpl.txt listen/HAGEZI_LICENSE_GPL-3.0.txt || true
       - name: Veröffentlichen, falls sich etwas geändert hat
         run: |
           # nur Domains vergleichen (die Kopfzeile enthält das Datum)
-          if git diff --quiet -I '^#' -- listen/vz_fakeshops.txt; then echo "Keine neuen Warnungen."; exit 0; fi
+          if git diff --quiet -I '^#' -- listen/ && [ -z "$(git ls-files --others --exclude-standard listen/)" ]; then echo "Keine neuen Einträge."; exit 0; fi
           git config user.name "scamlight-bot"
           git config user.email "scamlight-bot@users.noreply.github.com"
-          git add listen/vz_fakeshops.txt
+          git add listen/
           git commit -m "Fake-Shop-Liste $(date -u +%F)"
           git push
