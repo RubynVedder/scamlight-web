@@ -18,7 +18,7 @@ jobs:
           python-version: "3.12"
       - name: Liste neu erzeugen
         run: python3 tools/build_vz_list.py 4 listen/vz_fakeshops.txt tools/known_domains.bin
-      - name: HaGeZi-Liste „Fake“ spiegeln (GPL-3.0, Wunsch von HaGeZi: über eigenen Server statt direkt)
+      - name: "HaGeZi-Liste Fake spiegeln (GPL-3.0, über eigenen Server statt direkt)"
         run: |
           curl -fsSL --retry 3 -o /tmp/hagezi.txt https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/fake-onlydomains.txt
           # Plausibilität: mindestens 1000 Einträge, sonst alte Kopie behalten
