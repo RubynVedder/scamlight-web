@@ -14,6 +14,13 @@ ScamLight shows a simple traffic light while you browse and warns about fake sho
 no tracking, no account. All checks run on the phone. The app is in German and focused on the German market.
 More at **https://scamlight.de**.
 
+## 📷 Checking a shop by screenshot – hold the phone sideways!
+In portrait mode, mobile browsers often show only the **end** of the address (`royalqueenseeds.de` becomes
+`queenseeds.de`). ScamLight would then check the wrong site. So:
+
+- **Turn the phone sideways (landscape)** before taking the screenshot – in landscape the full address is visible.
+- Even easier: tap **"Share"** in the browser and pick **ScamLight** – it then receives the complete address.
+
 ## How it decides
 
 - **Known lists:** the fake-shop warning list of the German consumer advice centres (Verbraucherzentralen)

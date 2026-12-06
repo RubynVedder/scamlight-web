@@ -13,6 +13,13 @@ Signatur (SHA-256): `53f7f8e0cc68cb225bb9a4f2f777ec2f6cfaa7efe15fbda1497afb5f449
 ScamLight zeigt beim Surfen eine einfache Ampel und warnt vor Fake-Shops und Betrugsseiten – ohne Werbung, ohne
 Tracking, ohne Konto. Mehr unter **https://scamlight.de**.
 
+## 📷 Shop per Bildschirmfoto prüfen – Handy quer halten!
+Hochkant zeigt der Browser auf dem Handy oft nur das **Ende** der Adresse (aus `royalqueenseeds.de` wird
+`queenseeds.de`). ScamLight prüft dann die falsche Seite. Deshalb:
+
+- **Handy quer (waagerecht) drehen**, dann das Bildschirmfoto machen – quer ist die ganze Adresse zu sehen.
+- Noch einfacher: im Browser auf **„Teilen“** tippen und **ScamLight** wählen – dann kommt die vollständige Adresse an.
+
 ---
 
 ## Über dieses Repo
