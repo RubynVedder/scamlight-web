@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-05
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-06
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 ai-connect.ai
 aio-vita.com
@@ -82,7 +82,6 @@ einstefeg.shop
 elektrocenters.de
 energiehofvahle.de
 engelhardt-holzhandlung.de
-escobike.shop
 escooterweltt.de
 eshop.stonebournea.com
 fb-holz.com
