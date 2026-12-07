@@ -84,6 +84,8 @@ footer .cols{display:flex;flex-wrap:wrap;gap:.6rem 2rem}
 @media (max-width:52rem){.legend,.phones{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.video{grid-template-columns:1fr}
 .hero .wrap{grid-template-columns:1fr}.lights{flex-direction:row;justify-self:start}.lights span{width:3rem;height:3rem}.stamp{display:none}
 .phones{max-width:20rem;margin:0 auto}nav{margin-left:0}}
+.tipp{display:flex;gap:1.1rem;align-items:flex-start;margin-top:1.6rem;background:rgba(6,40,52,.75);border:1px solid rgba(40,216,240,.5);border-left:6px solid var(--cyan);border-radius:1rem;padding:1.1rem 1.3rem;color:#c9d2e4}
+.tipp strong{color:var(--cyan);font-size:1.1rem}.tipp-ic{font-size:2rem;line-height:1;white-space:nowrap}
 </style></head>
 <body><header><div class="bar wrap"><a class="brand" href="/"><svg width="22" height="36" viewBox="0 0 22 36" aria-hidden="true"><rect x="1" y="1" width="20" height="34" rx="6" fill="#05070e" stroke="#1f2a48"/><circle cx="11" cy="9" r="4.2" fill="#eb4646"/><circle cx="11" cy="18" r="4.2" fill="#f0be32"/><circle cx="11" cy="27" r="4.2" fill="#3cdc82"/></svg>ScamLight</a>
 <nav><a href="#ampel">Ampel</a><a href="#funktionen">Funktionen</a><a href="#video">Video</a><a href="#download">Download</a><a href="/datenschutz/">Datenschutz</a><a href="/impressum/">Impressum</a></nav>
@@ -122,6 +124,8 @@ footer .cols{display:flex;flex-wrap:wrap;gap:.6rem 2rem}
 <figure class="phone"><img src="img/app2.webp" alt="Gelber Hinweis: Diese Seite ist vielleicht nicht PayPal" loading="lazy"><figcaption>Hinweis bei Verdacht</figcaption></figure>
 <figure class="phone"><img src="img/app3.webp" alt="Shop prüfen: gelbe Vorsicht-Meldung mit Gründen" loading="lazy"><figcaption>Online-Shop prüfen</figcaption></figure>
 </div>
+<div class="tipp"><span class="tipp-ic" aria-hidden="true">📱↻</span><div><strong>Tipp für „Shop prüfen“: Handy quer halten!</strong><br>
+Machen Sie den Screenshot vom Shop am besten <b>waagerecht</b>. Hochkant zeigt Chrome oft nur das Ende der Adresse – aus „royalqueenseeds.de“ wird dann „queenseeds.de“. Quer ist die ganze Adresse zu sehen und ScamLight prüft den richtigen Shop.</div></div>
 </section>
 
 <section id="funktionen">
@@ -160,7 +164,7 @@ Erfahrungsberichten – nur mit dem Namen des Shops.</p></div>
 <h2>Download</h2>
 <div class="dl">
 <a class="btn btn-go" href="https://github.com/RubynVedder/scamlight-web/releases/download/v0.1.1/ScamLight-0.1.1.apk">⬇ ScamLight 0.1.1 herunterladen (APK, 46 MB)</a>
-<ul class="steps"><li>Datei auf dem Handy öffnen</li><li>„Installation aus dieser Quelle erlauben“</li><li>Installieren</li></ul>
+<ul class="steps"><li>Datei auf dem Handy öffnen</li><li>„Installation aus dieser Quelle erlauben“</li><li>Installieren</li><li>Für „Shop prüfen“: Handy quer halten</li></ul>
 <p>Testversion für Android 8 oder neuer. Im Google Play Store ist ScamLight noch nicht erhältlich.</p>
 <small>Prüfsumme der Signatur (SHA-256): 53f7f8e0cc68cb225bb9a4f2f777ec2f6cfaa7efe15fbda1497afb5f449ad835 · <a href="https://github.com/RubynVedder/scamlight-web/releases/tag/v0.1.1">Versionshinweise</a></small>
 </div>
