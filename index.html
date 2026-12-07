@@ -85,7 +85,7 @@ footer .cols{display:flex;flex-wrap:wrap;gap:.6rem 2rem}
 .hero .wrap{grid-template-columns:1fr}.lights{flex-direction:row;justify-self:start}.lights span{width:3rem;height:3rem}.stamp{display:none}
 .phones{max-width:20rem;margin:0 auto}nav{margin-left:0}}
 .tipp{display:flex;gap:1.1rem;align-items:flex-start;margin-top:1.6rem;background:rgba(6,40,52,.75);border:1px solid rgba(40,216,240,.5);border-left:6px solid var(--cyan);border-radius:1rem;padding:1.1rem 1.3rem;color:#c9d2e4}
-.tipp strong{color:var(--cyan);font-size:1.1rem}.tipp-ic{font-size:2rem;line-height:1;white-space:nowrap}
+.tipp strong{color:var(--cyan);font-size:1.1rem}.tipp-ic{flex:none;line-height:0}.kipp{transform-origin:60px 60px;transform-box:view-box;animation:kipp 4s ease-in-out infinite}.pfeil{animation:pf 4s ease-in-out infinite}@keyframes kipp{0%,20%{transform:rotate(0)}45%,85%{transform:rotate(90deg)}100%{transform:rotate(0)}}@keyframes pf{0%,15%{opacity:1}30%,90%{opacity:0}100%{opacity:1}}@media (prefers-reduced-motion:reduce){.kipp{animation:none;transform:rotate(90deg)}.pfeil{animation:none}}.tipp{align-items:center}
 </style></head>
 <body><header><div class="bar wrap"><a class="brand" href="/"><svg width="22" height="36" viewBox="0 0 22 36" aria-hidden="true"><rect x="1" y="1" width="20" height="34" rx="6" fill="#05070e" stroke="#1f2a48"/><circle cx="11" cy="9" r="4.2" fill="#eb4646"/><circle cx="11" cy="18" r="4.2" fill="#f0be32"/><circle cx="11" cy="27" r="4.2" fill="#3cdc82"/></svg>ScamLight</a>
 <nav><a href="#ampel">Ampel</a><a href="#funktionen">Funktionen</a><a href="#video">Video</a><a href="#download">Download</a><a href="/datenschutz/">Datenschutz</a><a href="/impressum/">Impressum</a></nav>
@@ -124,7 +124,7 @@ footer .cols{display:flex;flex-wrap:wrap;gap:.6rem 2rem}
 <figure class="phone"><img src="img/app2.webp" alt="Gelber Hinweis: Diese Seite ist vielleicht nicht PayPal" loading="lazy"><figcaption>Hinweis bei Verdacht</figcaption></figure>
 <figure class="phone"><img src="img/app3.webp" alt="Shop prüfen: gelbe Vorsicht-Meldung mit Gründen" loading="lazy"><figcaption>Online-Shop prüfen</figcaption></figure>
 </div>
-<div class="tipp"><span class="tipp-ic" aria-hidden="true">📱↻</span><div><strong>Tipp für „Shop prüfen“: Handy quer halten!</strong><br>
+<div class="tipp"><span class="tipp-ic" aria-hidden="true"><svg viewBox="0 0 120 120" width="110" height="110"><g class="kipp"><rect x="38" y="18" width="44" height="84" rx="9" fill="#05070e" stroke="#28d8f0" stroke-width="4"/><rect x="44" y="28" width="32" height="10" rx="2" fill="#28d8f0" opacity=".85"/><rect x="44" y="44" width="32" height="44" rx="3" fill="#1f2a48"/><circle cx="60" cy="95" r="2.6" fill="#28d8f0"/></g><path class="pfeil" d="M96 30 A44 44 0 0 1 104 66" fill="none" stroke="#3cdc82" stroke-width="5" stroke-linecap="round"/><path class="pfeil" d="M96 62 L104 70 L110 59" fill="none" stroke="#3cdc82" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Tipp für „Shop prüfen“: Handy quer halten!</strong><br>
 Machen Sie den Screenshot vom Shop am besten <b>waagerecht</b>. Hochkant zeigt Chrome oft nur das Ende der Adresse – aus „schuhe-outlet-berlin.de“ wird dann nur „outlet-berlin.de“. Quer ist die ganze Adresse zu sehen und ScamLight prüft den richtigen Shop.</div></div>
 </section>
 
