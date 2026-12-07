@@ -41,3 +41,7 @@ Hand bearbeiten. Die Liste aktualisiert `.github/workflows/listen-aktualisieren.
 - `listen/hagezi_fake.txt`: Includes data from HaGeZi DNS Blocklists (https://github.com/hagezi/dns-blocklists), licensed under GPL-3.0 (Lizenztext: `listen/HAGEZI_LICENSE_GPL-3.0.txt`)
 - `tools/known_domains.bin`: Hash-Werte aus der Majestic Million (CC BY 3.0, https://majestic.com)
 - Kontakt: kontakt@scamlight.de · Impressum: https://scamlight.de/impressum/
+
+---
+
+Ideen, Konzeptionen und Umsetzungen in Zusammenarbeit mit Richel Vedder.
