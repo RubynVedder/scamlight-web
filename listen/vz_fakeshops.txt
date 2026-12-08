@@ -1,15 +1,15 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-07
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-08
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 ai-connect.ai
 aio-vita.com
 albuni-24.de
-allergocover.care
 ancientcoinjournal.com
 arueci.com
 ascherslebener-holzhandel.de
 atheim.de
 auktionshaus-reichmann.de
 auraverely.com
+ausdemhaeuschen-garbsen.de
 avelofahrrad.de
 aznshdxc.shop
 b-chauffage.de
@@ -20,7 +20,6 @@ bauhauuss.de
 beliebteapotheken.com
 bellaro-store.de
 berger-brennstoffe.com
-bergmann-outdoor.com
 berkklan.myshopify.com
 bgmbgroupe.com
 bhsbrennholzservicegmbh.de
@@ -37,9 +36,9 @@ brennholz-hans.de
 brennholz-kammer.de
 brennholzangebot.com
 brennholzbredemeier.com
+brennholzdesign-hendungen.de
 brennholzhandelgerhold.com
 brennholzmuscheid.com
-brennholzprofipretzl.de
 brennholztuehandel.de
 brennholzullrich.com
 brennstoffe-kappus.com
@@ -47,9 +46,7 @@ brennstoffemokstat.shop
 brettspielmeister.shop
 btrgservices.com
 bubelles.com
-buchlaterne.de
 campinglagea.com
-campusfahrradergmbh.de
 casualtry.de
 cemira.shop
 centraltradingshop.com
@@ -62,7 +59,6 @@ comfyclogs.store
 cosmictower.ch
 cowboy-brothers.de
 cravhaus.myshopify.com
-daily-outfit.de
 dankers-containers.de
 datenfin.de
 dc-versand.de
@@ -71,20 +67,18 @@ de.novintra.shop
 de.plantiter.shop
 delvaxor.shop
 denuppad.com
-dieameisenmaler.com
 dm-bauhandel.de
 dtbsajsa.shop
 ebikezeit-fahrrad.de
 edelmetalle-web.de
 edlightberlin.de
-eg-tradeshop.com
 einstefeg.shop
 elektrocenters.de
 energiehofvahle.de
 engelhardt-holzhandlung.de
-escobike.shop
 escooterweltt.de
 eshop.stonebournea.com
+export24-shop.de
 fb-holz.com
 fbbrennholz.de
 fbforstundbrennholzgmbh.com
@@ -166,11 +160,13 @@ kaiserstadtcontainergmbh.de
 kaminexpertstore.com
 kaminholz-wohnort.com
 kaminholzhalstenbekgmbh.com
+kaminholzliebe.com
 kanzlei-owl.com
 kartensammlungen.com
 kfzdaten24.de
 kickhoodies.de
 kiezstoff.shop
+kleinaberfein-jessi.de
 klimaanlageportal.de
 klimatmas.com
 kochmeister.store
@@ -251,6 +247,7 @@ puppeace.de
 purekaffee.com
 qpgkzptk.shop
 ra-hartmann.org
+rabbce.com
 rad-held.com
 radfit24.com
 radmarkt-schaeler.de
@@ -273,8 +270,10 @@ scandiwarm.com
 scarmoda.com
 schnurrbande.shop
 schuhe.live
+selfsurprise-bremen.de
 servicehanschen-kg.com
 sicama.eu
+sistersfashionstyle.de
 skiwaxcare.com
 slktggph.shop
 smarthos.de
@@ -303,6 +302,7 @@ telesgo.shop
 thevintagefactory.de
 tkmatt.com
 tom-trailer.com
+torivano.shop
 touchedhome.shop
 tryhgi.shop
 twinlaze.store
@@ -312,10 +312,12 @@ ulvenz-ki.io
 uqsjmnnr.shop
 urbanfashia.com
 vanessamaishop.de
+vanessas-kreativstueble.de
 varileoutdoors.shop
 variloshop.shop
 verlinggroup.com
 vetains.shop
+villawuffgmbh.com
 vitus-hamburg.de
 vnpsfyme.shop
 voltrevier.de
