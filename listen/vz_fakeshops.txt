@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-08
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-09
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 ai-connect.ai
 aio-vita.com
@@ -10,7 +10,9 @@ atheim.de
 auktionshaus-reichmann.de
 auraverely.com
 ausdemhaeuschen-garbsen.de
+autohn.de
 avelofahrrad.de
+avitus-partners.de
 aznshdxc.shop
 b-chauffage.de
 balkonstrim.com
@@ -32,6 +34,7 @@ bonprixmode.com
 borde-brennholzpaulusgmbh.com
 boxtrail.de
 bravoonex.shop
+bremfeldkredit-kredit.de
 brennholz-hans.de
 brennholz-kammer.de
 brennholzangebot.com
@@ -56,7 +59,6 @@ charentesalliance.com
 cjuuri.shop
 cmnixogb.shop
 comfyclogs.store
-cosmictower.ch
 cowboy-brothers.de
 cravhaus.myshopify.com
 dankers-containers.de
@@ -113,7 +115,6 @@ grillhausug.com
 grinmeup.shop
 grocery-awholesale.shop
 grondberg.de
-gruenliva.de
 handyheldenshop.de
 hanse-treuhand.com
 hanseatischercontainerservicegmbh.de
@@ -162,6 +163,7 @@ kaminholz-wohnort.com
 kaminholzhalstenbekgmbh.com
 kaminholzliebe.com
 kanzlei-owl.com
+kanzlei-rinke.net
 kartensammlungen.com
 kfzdaten24.de
 kickhoodies.de
@@ -237,7 +239,6 @@ pellets-anhanger-premium.de
 pelloggmbh.de
 pepestiershop.com
 philoro-de.to
-philoro.online
 portanol.shop
 presta-bois.com
 print-1.com
