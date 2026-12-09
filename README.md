@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-## 🎬 Demo-Video
+## 🎬 Video
 
 [![ScamLight in Aktion – Video ansehen](https://img.youtube.com/vi/gFjKjQpw49U/hqdefault.jpg)](https://youtu.be/gFjKjQpw49U)
 
