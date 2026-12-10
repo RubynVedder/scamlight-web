@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-09
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-10
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 ai-connect.ai
 aio-vita.com
@@ -24,13 +24,11 @@ bellaro-store.de
 berger-brennstoffe.com
 berkklan.myshopify.com
 bgmbgroupe.com
-bhsbrennholzservicegmbh.de
 bikeservice-store.com
 bikestock-shop.de
 biokontor.shop
 bk-versand.de
 boatpumpzone.com
-bonprixmode.com
 borde-brennholzpaulusgmbh.com
 boxtrail.de
 bravoonex.shop
@@ -41,13 +39,9 @@ brennholzangebot.com
 brennholzbredemeier.com
 brennholzdesign-hendungen.de
 brennholzhandelgerhold.com
-brennholzmuscheid.com
-brennholztuehandel.de
 brennholzullrich.com
-brennstoffe-kappus.com
 brennstoffemokstat.shop
 brettspielmeister.shop
-btrgservices.com
 bubelles.com
 campinglagea.com
 casualtry.de
@@ -69,6 +63,7 @@ de.novintra.shop
 de.plantiter.shop
 delvaxor.shop
 denuppad.com
+dethleffsen-brennholz.com
 dm-bauhandel.de
 dtbsajsa.shop
 ebikezeit-fahrrad.de
@@ -86,6 +81,7 @@ fbbrennholz.de
 fbforstundbrennholzgmbh.com
 ferreira-container.com
 feuer-und-holz.store
+feuerholz-sauerland.com
 feuerholzkiste.de
 fixardo.de
 forstbetrieb-rau.de
@@ -133,6 +129,7 @@ heizholz-express.com
 heizoel-classic.com
 heizoel-flink.de
 heizoel-genial.com
+heizoel-klassisch.com
 heizoel-online.com
 helvaron.shop
 herzstueckkueche.de
@@ -141,6 +138,7 @@ hewil-heizung.de
 holz-josh.de
 holz-market.com
 holzcoins.com
+holzfeuerjosefus.de
 holzgluck.de
 holzhandelholzhauer.com
 holzhofgmbh.de
@@ -153,6 +151,7 @@ ihrbrennholz.com
 instore-fashion.de
 ixsdwprg.shop
 jcs-technologies.de
+jenrich-holz.de
 johdorbrennholz.com
 joreniva.com
 kaffemaschinen.shop
@@ -162,7 +161,6 @@ kaminexpertstore.com
 kaminholz-wohnort.com
 kaminholzhalstenbekgmbh.com
 kaminholzliebe.com
-kanzlei-owl.com
 kanzlei-rinke.net
 kartensammlungen.com
 kfzdaten24.de
@@ -171,6 +169,7 @@ kiezstoff.shop
 kleinaberfein-jessi.de
 klimaanlageportal.de
 klimatmas.com
+knuth-architektur.de
 kochmeister.store
 kopfhoererbasis.com
 krovian.shop
@@ -215,6 +214,7 @@ msw-handel.de
 mynhusnc.shop
 mytelhandys.de
 ndb-shop.com
+neoteq-one.com
 netzpro.shop
 netzpunkt.myshopify.com
 newblue-tradingshop.com
@@ -238,7 +238,6 @@ pelletmarkts.de
 pellets-anhanger-premium.de
 pelloggmbh.de
 pepestiershop.com
-philoro-de.to
 portanol.shop
 presta-bois.com
 print-1.com
@@ -259,7 +258,6 @@ rebocas.de
 rebocas.shop
 reisholz.de
 reynamobel.shop
-riedelweinglaser.de
 rogntwxw.shop
 rollopark.com
 rostock-scooter.de
@@ -272,13 +270,16 @@ scarmoda.com
 schnurrbande.shop
 schuhe.live
 selfsurprise-bremen.de
-servicehanschen-kg.com
+shedrow.myshopify.com
+shop.brennholzhartig.de
+shopmaniacs-store.myshopify.com
 sicama.eu
 sistersfashionstyle.de
 skiwaxcare.com
 slktggph.shop
 smarthos.de
 soniferaheim.de
+sousaltd.de
 spiritprofi.com
 srcrqycw.shop
 stahlprofi24.com
@@ -335,7 +336,6 @@ weldora.de
 werkelio.de
 werksrader24.de
 werksraeder-24.de
-weteextees.com
 whndiisb.shop
 winzerglueck.com
 wloka-brennholz.de
@@ -353,4 +353,5 @@ zeraphino.com
 znvzhsbw.shop
 zovrilo.com
 zubehorizon.de
+zupro-handel.de
 zvelonium.de
