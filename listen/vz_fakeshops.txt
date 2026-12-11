@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-10
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-11
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 ai-connect.ai
 aio-vita.com
@@ -8,7 +8,6 @@ arueci.com
 ascherslebener-holzhandel.de
 atheim.de
 auktionshaus-reichmann.de
-auraverely.com
 ausdemhaeuschen-garbsen.de
 autohn.de
 avelofahrrad.de
@@ -83,6 +82,7 @@ ferreira-container.com
 feuer-und-holz.store
 feuerholz-sauerland.com
 feuerholzkiste.de
+filstal-forst-ug.com
 fixardo.de
 forstbetrieb-rau.de
 franke-kaufhaus.de
