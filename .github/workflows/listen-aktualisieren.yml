@@ -24,6 +24,8 @@ jobs:
           # Plausibilität: mindestens 1000 Einträge, sonst alte Kopie behalten
           if [ "$(grep -vc '^#' /tmp/hagezi.txt)" -ge 1000 ]; then cp /tmp/hagezi.txt listen/hagezi_fake.txt; else echo "HaGeZi-Liste unplausibel, behalte alte"; fi
           curl -fsSL --retry 3 -o /tmp/gpl.txt https://www.gnu.org/licenses/gpl-3.0.txt && cp /tmp/gpl.txt listen/HAGEZI_LICENSE_GPL-3.0.txt || true
+      - name: Anzahl fuer die Webseite neu zaehlen
+        run: python3 tools/build_count.py
       - name: Veröffentlichen, falls sich etwas geändert hat
         run: |
           # nur Domains vergleichen (die Kopfzeile enthält das Datum)

@@ -30,7 +30,7 @@ background:linear-gradient(90deg,rgba(5,8,18,.96) 0%,rgba(5,8,18,.85) 40%,rgba(5
 .bubble:after{content:"";position:absolute;left:34px;bottom:-16px;border:9px solid transparent;border-top:12px solid #fff;border-left-width:4px}
 .hero p.lead{color:#c9d2e4;font-size:1.15rem;max-width:34rem;margin:0 0 1.8rem}
 .stamp{position:absolute;right:9rem;bottom:2.2rem;transform:rotate(-8deg);border:7px solid var(--red);color:var(--red);font-weight:900;
-font-size:2.6rem;padding:.1rem 1.1rem;border-radius:14px;letter-spacing:.02em;text-shadow:0 0 18px rgba(235,70,70,.45);box-shadow:0 0 24px rgba(235,70,70,.25)}
+font-size:2.6rem;padding:.1rem 1.1rem;border-radius:14px;letter-spacing:.02em;text-shadow:0 0 18px rgba(235,70,70,.45);box-shadow:0 0 24px rgba(235,70,70,.25);background:rgba(235,70,70,.08)}
 .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85em 1.5em;border-radius:999px;font-weight:800;text-decoration:none;font-size:1.05rem}
 .btn-go{background:var(--green);color:#06140c;box-shadow:0 0 28px rgba(60,220,130,.35)}
 .btn-go:hover{filter:brightness(1.08)}
@@ -82,7 +82,8 @@ h2{font-size:clamp(1.6rem,3vw,2.1rem);margin:0 0 .4rem;font-weight:800}
 footer{border-top:1px solid var(--line);margin-top:4rem;padding:1.8rem 0 2.6rem;color:var(--muted);font-size:.92rem;background:rgba(5,8,18,.6)}
 footer .cols{display:flex;flex-wrap:wrap;gap:.6rem 2rem}
 @media (max-width:52rem){.legend,.phones{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.video{grid-template-columns:1fr}
-.hero .wrap{grid-template-columns:1fr}.lights{flex-direction:row;justify-self:start}.lights span{width:3rem;height:3rem}.stamp{display:none}
+.hero .wrap{grid-template-columns:1fr}.lights{flex-direction:row;justify-self:start}.lights span{width:3rem;height:3rem}
+.stamp{position:static;transform:rotate(-4deg);justify-self:start;margin-top:1.2rem;font-size:1.9rem;border-width:5px}
 .phones{max-width:20rem;margin:0 auto}nav{margin-left:0}}
 .tipp{display:flex;gap:1.1rem;align-items:flex-start;margin-top:1.6rem;background:rgba(6,40,52,.75);border:1px solid rgba(40,216,240,.5);border-left:6px solid var(--cyan);border-radius:1rem;padding:1.1rem 1.3rem;color:#c9d2e4}
 .tipp strong{color:var(--cyan);font-size:1.1rem}.tipp-ic{flex:none;line-height:0}.kipp{transform-origin:60px 60px;transform-box:view-box;animation:kipp 4s ease-in-out infinite}.pfeil{animation:pf 4s ease-in-out infinite}@keyframes kipp{0%,20%{transform:rotate(0)}45%,85%{transform:rotate(90deg)}100%{transform:rotate(0)}}@keyframes pf{0%,15%{opacity:1}30%,90%{opacity:0}100%{opacity:1}}@media (prefers-reduced-motion:reduce){.kipp{animation:none;transform:rotate(90deg)}.pfeil{animation:none}}.tipp{align-items:center}
@@ -102,7 +103,7 @@ footer .cols{display:flex;flex-wrap:wrap;gap:.6rem 2rem}
 &nbsp;<a class="btn btn-ghost" href="#video">▶ Video ansehen</a>
 </div>
 <div class="lights anim" aria-hidden="true"><span class="l-r"></span><span class="l-y"></span><span class="l-g"></span></div>
-<div class="stamp" aria-hidden="true">FAKE-SHOP</div>
+<div class="stamp">FAKE-SHOP</div>
 </div></div>
 
 <main class="wrap">
@@ -132,7 +133,7 @@ Machen Sie den Screenshot vom Shop am besten <b>waagerecht</b>. Hochkant zeigt C
 <h2>Funktionen</h2>
 <p class="sub">Alles, was ScamLight für Sie prüft.</p>
 <div class="grid">
-<div class="card"><span class="tag">Warnlisten</span><h3>Über 10.000 bekannte Fake-Shops</h3>
+<div class="card"><span class="tag">Warnlisten</span><h3><span id="anzahl">10.291</span> bekannte Fake-Shops</h3>
 <p>Fake-Shop-Warnungen der Verbraucherzentralen (täglich aktualisiert) und die offene HaGeZi-Liste bekannter
 Fake-Shops und Betrugsseiten. Der Abgleich passiert auf Ihrem Handy.<br /><small>Includes data from HaGeZi DNS Blocklists (<a href="https://github.com/hagezi/dns-blocklists">https://github.com/hagezi/dns-blocklists</a>), licensed under GPL-3.0 (<a href="/listen/HAGEZI_LICENSE_GPL-3.0.txt">Lizenztext</a>).</small></p></div>
 <div class="card"><span class="tag">Heuristik</span><h3>Unbekannte Shops erkennen</h3>
@@ -170,6 +171,8 @@ Erfahrungsberichten – nur mit dem Namen des Shops.</p></div>
 </div>
 <p class="note">ScamLight erkennt viele, aber nicht alle Betrugsseiten. Bleiben Sie trotzdem aufmerksam.
 Im Zweifel hilft der <a href="https://www.verbraucherzentrale.de/fakeshopfinder-71560">Fakeshop-Finder der Verbraucherzentralen</a>.</p>
+<p class="note">Offen und prüfbar: Der Quellcode liegt auf <a href="https://github.com/RubynVedder/scamlight-web">GitHub</a>,
+die Warnlisten werden jeden Tag automatisch aktualisiert. Die App wurde bisher <span id="dl-count">10</span>-mal geladen.</p>
 </section>
 </main>
 <footer><div class="wrap cols">
@@ -179,4 +182,11 @@ Im Zweifel hilft der <a href="https://www.verbraucherzentrale.de/fakeshopfinder-
 <span>Local-First: Die Prüfung läuft auf Ihrem Gerät. Diese Webseite setzt keine Cookies und kein Tracking.</span>
 <span>Ideen, Konzeptionen und Umsetzungen in Zusammenarbeit mit Richel Vedder.</span>
 </div></footer>
+<script>
+// Zahlen aktuell halten: eigene Datei (gleiche Seite) und GitHub-Release-API.
+fetch("listen/anzahl.txt",{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){
+ var n=parseInt(t,10);if(n>0)document.getElementById("anzahl").textContent=n.toLocaleString("de-DE");}).catch(function(){});
+fetch("https://api.github.com/repos/RubynVedder/scamlight-web/releases/latest").then(function(r){return r.ok?r.json():null}).then(function(j){
+ if(j&&j.assets&&j.assets[0]){var c=j.assets[0].download_count;if(c>0)document.getElementById("dl-count").textContent=c;}}).catch(function(){});
+</script>
 </body></html>
