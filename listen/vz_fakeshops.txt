@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-11
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-12
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 ai-connect.ai
 aio-vita.com
@@ -54,6 +54,7 @@ cmnixogb.shop
 comfyclogs.store
 cowboy-brothers.de
 cravhaus.myshopify.com
+crimelawyer.de
 dankers-containers.de
 datenfin.de
 dc-versand.de
@@ -65,13 +66,13 @@ denuppad.com
 dethleffsen-brennholz.com
 dm-bauhandel.de
 dtbsajsa.shop
-ebikezeit-fahrrad.de
 edelmetalle-web.de
 edlightberlin.de
 einstefeg.shop
 elektrocenters.de
 energiehofvahle.de
 engelhardt-holzhandlung.de
+ergokinder.de
 escooterweltt.de
 eshop.stonebournea.com
 export24-shop.de
@@ -99,6 +100,7 @@ garantie2ans.com
 garmica.shop
 gartenexperte24.com
 gartenhandel-poltermann.de
+getfuelback.de
 gfadenoaillac.com
 gluecksgriff-wohnen-salzuflen.de
 glutbar.de
@@ -260,6 +262,7 @@ reisholz.de
 reynamobel.shop
 rogntwxw.shop
 rollopark.com
+rosenauer-recht.de
 rostock-scooter.de
 rudolphmaschine.de
 sagewerkdumler.com
@@ -308,7 +311,6 @@ torivano.shop
 touchedhome.shop
 tryhgi.shop
 twinlaze.store
-uaxmncug.shop
 ufheimwerker-de.com
 ulvenz-ki.io
 uqsjmnnr.shop
@@ -321,7 +323,6 @@ verlinggroup.com
 vetains.shop
 villawuffgmbh.com
 vitus-hamburg.de
-vnpsfyme.shop
 voltrevier.de
 volturexa.de
 voltuva.de
@@ -332,7 +333,6 @@ waldflamma.com
 waschmaschinenanschluss.hamburg
 watch-zorlu.de
 weinlandhub.com
-weldora.de
 werkelio.de
 werksrader24.de
 werksraeder-24.de
@@ -350,7 +350,6 @@ zalurexen.com
 zauberbeam.de
 zenpa.shop
 zeraphino.com
-znvzhsbw.shop
 zovrilo.com
 zubehorizon.de
 zupro-handel.de
