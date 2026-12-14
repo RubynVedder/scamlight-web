@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-13
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-14
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 ai-connect.ai
 aio-vita.com
@@ -258,7 +258,6 @@ rautnerwert-ki.io
 rbotik.shop
 rebocas.de
 rebocas.shop
-reisholz.de
 reynamobel.shop
 rogntwxw.shop
 rollopark.com
@@ -311,6 +310,7 @@ torivano.shop
 touchedhome.shop
 tryhgi.shop
 twinlaze.store
+uaxmncug.shop
 ufheimwerker-de.com
 ulvenz-ki.io
 uqsjmnnr.shop
