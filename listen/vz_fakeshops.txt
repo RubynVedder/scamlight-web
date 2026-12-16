@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-14
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-16
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 ai-connect.ai
 aio-vita.com
@@ -69,6 +69,7 @@ dtbsajsa.shop
 edelmetalle-web.de
 edlightberlin.de
 einstefeg.shop
+electronics-meichelbock.com
 elektrocenters.de
 energiehofvahle.de
 engelhardt-holzhandlung.de
@@ -85,6 +86,7 @@ feuerholz-sauerland.com
 feuerholzkiste.de
 filstal-forst-ug.com
 fixardo.de
+flmarkt.de
 forstbetrieb-rau.de
 franke-kaufhaus.de
 frankefahrrad.de
@@ -184,6 +186,7 @@ lanyera.com
 laserie50.com
 leagpellts.de
 leisewind.com
+leydan.nl
 lidlrabatt.com
 lkwpetru-shop.com
 luxwaynordic.de
@@ -253,7 +256,6 @@ rabbce.com
 rad-held.com
 radfit24.com
 radmarkt-schaeler.de
-raumnote.de
 rautnerwert-ki.io
 rbotik.shop
 rebocas.de
@@ -262,8 +264,8 @@ reynamobel.shop
 rogntwxw.shop
 rollopark.com
 rosenauer-recht.de
-rostock-scooter.de
 rudolphmaschine.de
+saarbiber-brennholz.com
 sagewerkdumler.com
 saia-maschinen.com
 saspromordi.com
@@ -289,7 +291,6 @@ starkg.de
 stg-beratung.de
 stiefelwerkstatt.shop
 store.corvinexo.com
-store.elvaritaro.com
 store.kingslora.com
 store.newset.org
 store.ppdut.net
@@ -303,14 +304,12 @@ tawagold.com
 tawagold.store
 teichpoint.live
 telesgo.shop
-thevintagefactory.de
 tkmatt.com
 tom-trailer.com
 torivano.shop
 touchedhome.shop
 tryhgi.shop
 twinlaze.store
-uaxmncug.shop
 ufheimwerker-de.com
 ulvenz-ki.io
 uqsjmnnr.shop
@@ -322,6 +321,7 @@ variloshop.shop
 verlinggroup.com
 vetains.shop
 villawuffgmbh.com
+viondeck.de
 vitus-hamburg.de
 voltrevier.de
 volturexa.de
@@ -339,6 +339,7 @@ werksraeder-24.de
 whndiisb.shop
 winzerglueck.com
 wloka-brennholz.de
+wolfgang-amadeus-apotheke-muenchen.de
 wolle-weinreich-muehlhausen.de
 wollewerk.com
 woodhouse-betrieb-de.com
