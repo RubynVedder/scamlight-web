@@ -1,8 +1,10 @@
 # Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-16
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
+1tab.de
 ai-connect.ai
 aio-vita.com
 albuni-24.de
+allbaushop.com
 ancientcoinjournal.com
 arueci.com
 ascherslebener-holzhandel.de
@@ -66,6 +68,7 @@ denuppad.com
 dethleffsen-brennholz.com
 dm-bauhandel.de
 dtbsajsa.shop
+edelmetalle-mond.de
 edelmetalle-web.de
 edlightberlin.de
 einstefeg.shop
@@ -102,6 +105,7 @@ garantie2ans.com
 garmica.shop
 gartenexperte24.com
 gartenhandel-poltermann.de
+gartenvero.myshopify.com
 getfuelback.de
 gfadenoaillac.com
 gluecksgriff-wohnen-salzuflen.de
@@ -160,6 +164,7 @@ johdorbrennholz.com
 joreniva.com
 kaffemaschinen.shop
 kahla-official.com
+kahlade.com
 kaiserstadtcontainergmbh.de
 kaminexpertstore.com
 kaminholz-wohnort.com
@@ -202,6 +207,7 @@ market.stonebournea.com
 marktundmahl.de
 matratzeca.com
 maxtono.de
+mbizsgfm.shop
 mc-werkzeuge-ug.com
 meineebike.shop
 meloni2.com
@@ -210,14 +216,12 @@ mirrorlabel.de
 mkkrcwss.shop
 mnpozxtv.shop
 mobel-wahls.shop
-mobeloutletneheim.shop
 moelders24.de
 moellerbrennholz.de
 morgenwarme.de
 msihandelgmbh.de
 msw-handel.de
 mynhusnc.shop
-mytelhandys.de
 ndb-shop.com
 neoteq-one.com
 netzpro.shop
@@ -225,7 +229,6 @@ netzpunkt.myshopify.com
 newblue-tradingshop.com
 nicoudo.com
 nordtiva.de
-nordza.de
 numarver-muenzen.com
 nyftiwnh.shop
 oekoranch.de
@@ -240,16 +243,11 @@ pawmony.shop
 pbici.com
 pellet-werk.com
 pelletmarkts.de
-pellets-anhanger-premium.de
 pelloggmbh.de
-pepestiershop.com
 portanol.shop
 presta-bois.com
 print-1.com
 proconfort-sas.com
-pucaage.com
-puppeace.de
-purekaffee.com
 qpgkzptk.shop
 ra-hartmann.org
 rabbce.com
@@ -308,6 +306,7 @@ tkmatt.com
 tom-trailer.com
 torivano.shop
 touchedhome.shop
+tqkfdmzj.shop
 tryhgi.shop
 twinlaze.store
 ufheimwerker-de.com
@@ -351,6 +350,7 @@ zalurexen.com
 zauberbeam.de
 zenpa.shop
 zeraphino.com
+zmppt.com
 zovrilo.com
 zubehorizon.de
 zupro-handel.de
