@@ -33,8 +33,7 @@ Webseite der Android-App ScamLight (Impressum, Datenschutz) und die täglich akt
 `listen/vz_fakeshops.txt` (Fake-Shop-Warnungen der Verbraucherzentralen, Quelle: warnung.fakeshop-finder.de) und
 `listen/hagezi_fake.txt` (Spiegel der HaGeZi-Liste „Fake“).
 
-Die Seiten werden im App-Projekt mit `python3 scripts/build_site.py ~/scamlight-web` erzeugt – hier nicht von
-Hand bearbeiten. Die Liste aktualisiert `.github/workflows/listen-aktualisieren.yml` jeden Tag automatisch.
+Die Seiten werden direkt in diesem Repo gepflegt. Die Liste aktualisiert `.github/workflows/listen-aktualisieren.yml` jeden Tag automatisch.
 
 ## Quellen und Lizenzen
 - Fake-Shop-Warnungen: Verbraucherzentralen, https://warnung.fakeshop-finder.de/

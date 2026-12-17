@@ -43,8 +43,7 @@ Website of the ScamLight Android app (legal notice, privacy policy) and the dail
 `listen/vz_fakeshops.txt` (fake-shop warnings of the German consumer advice centres, source:
 warnung.fakeshop-finder.de) and `listen/hagezi_fake.txt` (mirror of the HaGeZi “Fake” list).
 
-The pages are generated in the app project with `python3 scripts/build_site.py ~/scamlight-web` – do not edit
-them by hand here. `.github/workflows/listen-aktualisieren.yml` updates the lists automatically every day.
+The pages are maintained directly in this repo. `.github/workflows/listen-aktualisieren.yml` updates the lists automatically every day.
 
 ## Sources and licenses
 - Fake-shop warnings: Verbraucherzentralen, https://warnung.fakeshop-finder.de/
