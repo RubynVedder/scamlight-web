@@ -171,8 +171,8 @@ Erfahrungsberichten – nur mit dem Namen des Shops.</p></div>
 </div>
 <p class="note">ScamLight erkennt viele, aber nicht alle Betrugsseiten. Bleiben Sie trotzdem aufmerksam.
 Im Zweifel hilft der <a href="https://www.verbraucherzentrale.de/fakeshopfinder-71560">Fakeshop-Finder der Verbraucherzentralen</a>.</p>
-<p class="note">Offen und prüfbar: Der Quellcode liegt auf <a href="https://github.com/RubynVedder/scamlight-web">GitHub</a>,
-die Warnlisten werden jeden Tag automatisch aktualisiert. Die App wurde bisher <span id="dl-count">10</span>-mal geladen.</p>
+<p class="note">Offen einsehbar: Diese Webseite und die Warnlisten liegen auf <a href="https://github.com/RubynVedder/scamlight-web">GitHub</a>. Der Quellcode der App selbst ist nicht öffentlich.
+Die Warnlisten werden jeden Tag automatisch aktualisiert.</p>
 </section>
 </main>
 <footer><div class="wrap cols">
@@ -183,10 +183,8 @@ die Warnlisten werden jeden Tag automatisch aktualisiert. Die App wurde bisher <
 <span>Ideen, Konzeptionen und Umsetzungen in Zusammenarbeit mit Richel Vedder.</span>
 </div></footer>
 <script>
-// Zahlen aktuell halten: eigene Datei (gleiche Seite) und GitHub-Release-API.
+// Zahl der Fake-Shops aktuell halten: eigene Datei (gleiche Seite).
 fetch("listen/anzahl.txt",{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){
  var n=parseInt(t,10);if(n>0)document.getElementById("anzahl").textContent=n.toLocaleString("de-DE");}).catch(function(){});
-fetch("https://api.github.com/repos/RubynVedder/scamlight-web/releases/latest").then(function(r){return r.ok?r.json():null}).then(function(j){
- if(j&&j.assets&&j.assets[0]){var c=j.assets[0].download_count;if(c>0)document.getElementById("dl-count").textContent=c;}}).catch(function(){});
 </script>
 </body></html>
