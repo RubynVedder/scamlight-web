@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-16
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-17
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 1tab.de
 ai-connect.ai
@@ -16,6 +16,7 @@ avelofahrrad.de
 avitus-partners.de
 aznshdxc.shop
 b-chauffage.de
+bacharmohamed.com
 balkonstrim.com
 balkunstrom.com
 bauer-brennstoffe.com
@@ -139,6 +140,7 @@ heizoel-flink.de
 heizoel-genial.com
 heizoel-klassisch.com
 heizoel-online.com
+hej-sanni-herne.de
 helvaron.shop
 herzstueckkueche.de
 heudorfer-fahrradladen.de
@@ -154,7 +156,6 @@ holzliefernexpress.de
 holzpro24.com
 holzverkauf-lfl.shop
 homeneext.shop
-hysellia.com
 ihrbrennholz.com
 instore-fashion.de
 ixsdwprg.shop
@@ -165,7 +166,6 @@ joreniva.com
 kaffemaschinen.shop
 kahla-official.com
 kahlade.com
-kaiserstadtcontainergmbh.de
 kaminexpertstore.com
 kaminholz-wohnort.com
 kaminholzhalstenbekgmbh.com
@@ -181,8 +181,8 @@ klimatmas.com
 knuth-architektur.de
 kochmeister.store
 kopfhoererbasis.com
+kristallwald.business
 krovian.shop
-kuchtafe.myshopify.com
 kuk-kaffee.de
 kullerpfote.store
 kuzvdlc.com
@@ -197,7 +197,6 @@ lkwpetru-shop.com
 luxwaynordic.de
 machinery-technologyeuropeltd.de
 madegsly.com
-makerklang.shop
 mannstasc.com
 market.ashfielden.com
 market.fieldcrofton.com
@@ -212,9 +211,7 @@ mc-werkzeuge-ug.com
 meineebike.shop
 meloni2.com
 mikarose.shop
-mirrorlabel.de
 mkkrcwss.shop
-mnpozxtv.shop
 mobel-wahls.shop
 moelders24.de
 moellerbrennholz.de
@@ -238,6 +235,7 @@ oko-heizung.de
 okobrennstoffeforstergmbh.com
 online-homeshop.de
 onxouiwn.shop
+packabout.de
 pagatxa.com
 pawmony.shop
 pbici.com
@@ -329,6 +327,7 @@ vornelaki.com
 vurida.com
 vuubdofp.shop
 waldflamma.com
+warmeholz.com
 waschmaschinenanschluss.hamburg
 watch-zorlu.de
 weinlandhub.com
