@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-17
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-18
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 1tab.de
 ai-connect.ai
@@ -155,7 +155,6 @@ holzhofgmbh.de
 holzliefernexpress.de
 holzpro24.com
 holzverkauf-lfl.shop
-homeneext.shop
 ihrbrennholz.com
 instore-fashion.de
 ixsdwprg.shop
@@ -209,7 +208,6 @@ maxtono.de
 mbizsgfm.shop
 mc-werkzeuge-ug.com
 meineebike.shop
-meloni2.com
 mikarose.shop
 mkkrcwss.shop
 mobel-wahls.shop
@@ -223,6 +221,7 @@ ndb-shop.com
 neoteq-one.com
 netzpro.shop
 netzpunkt.myshopify.com
+netzwerkdirekt.de
 newblue-tradingshop.com
 nicoudo.com
 nordtiva.de
@@ -246,6 +245,7 @@ portanol.shop
 presta-bois.com
 print-1.com
 proconfort-sas.com
+purekaffee.com
 qpgkzptk.shop
 ra-hartmann.org
 rabbce.com
