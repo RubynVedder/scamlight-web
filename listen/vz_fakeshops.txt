@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-18
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-19
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 1tab.de
 ai-connect.ai
@@ -24,7 +24,6 @@ bauhauuss.de
 beliebteapotheken.com
 bellaro-store.de
 berger-brennstoffe.com
-berkklan.myshopify.com
 bgmbgroupe.com
 bikeservice-store.com
 bikestock-shop.de
@@ -36,7 +35,6 @@ boxtrail.de
 bravoonex.shop
 bremfeldkredit-kredit.de
 brennholz-hans.de
-brennholz-kammer.de
 brennholzangebot.com
 brennholzbredemeier.com
 brennholzdesign-hendungen.de
@@ -48,10 +46,12 @@ bubelles.com
 campinglagea.com
 casualtry.de
 cemira.shop
+cemmotoculture.fr
 centraltradingshop.com
 cf-handelsshop.com
 cgholzhandel.de
 charentesalliance.com
+chiemgaupellets.com
 cjuuri.shop
 cmnixogb.shop
 comfyclogs.store
@@ -103,7 +103,6 @@ gaborschuhe.com
 gamefusioners.com
 garage-autosteve.com
 garantie2ans.com
-garmica.shop
 gartenexperte24.com
 gartenhandel-poltermann.de
 gartenvero.myshopify.com
@@ -111,10 +110,9 @@ getfuelback.de
 gfadenoaillac.com
 gluecksgriff-wohnen-salzuflen.de
 glutbar.de
-goia-direkt.de
 gold-outlet24.com
 goldtanne.de
-golfnavi.shop
+goldverkauf-edel.de
 grainpathlab.eu.cc
 grillhausug.com
 grinmeup.shop
@@ -128,7 +126,6 @@ hauke-verteilung.com
 hausandwerk.com
 hausaura.de
 haushaltswarendiscount.shop
-hausora.shop
 hauspellets.de
 hauusmarkt.myshopify.com
 havlo.de
@@ -146,7 +143,6 @@ herzstueckkueche.de
 heudorfer-fahrradladen.de
 hewil-heizung.de
 holz-josh.de
-holz-market.com
 holzcoins.com
 holzfeuerjosefus.de
 holzgluck.de
@@ -174,12 +170,15 @@ kartensammlungen.com
 kfzdaten24.de
 kickhoodies.de
 kiezstoff.shop
+kinzel-versand.de
+klein-brennstoffe.com
 kleinaberfein-jessi.de
 klimaanlageportal.de
 klimatmas.com
 knuth-architektur.de
 kochmeister.store
 kopfhoererbasis.com
+krauel-vertrieb.shop
 kristallwald.business
 krovian.shop
 kuk-kaffee.de
@@ -240,6 +239,7 @@ pawmony.shop
 pbici.com
 pellet-werk.com
 pelletmarkts.de
+pellets-gmbh24.de
 pelloggmbh.de
 portanol.shop
 presta-bois.com
@@ -305,6 +305,7 @@ tom-trailer.com
 torivano.shop
 touchedhome.shop
 tqkfdmzj.shop
+trelvosyssarl.com
 tryhgi.shop
 twinlaze.store
 ufheimwerker-de.com
