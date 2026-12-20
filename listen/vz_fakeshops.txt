@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-19
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-20
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 1tab.de
 ai-connect.ai
@@ -148,7 +148,6 @@ holzfeuerjosefus.de
 holzgluck.de
 holzhandelholzhauer.com
 holzhofgmbh.de
-holzliefernexpress.de
 holzpro24.com
 holzverkauf-lfl.shop
 ihrbrennholz.com
