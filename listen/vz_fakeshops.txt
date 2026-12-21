@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-20
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-21
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 1tab.de
 ai-connect.ai
