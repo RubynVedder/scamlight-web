@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-21
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-22
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 1tab.de
 ai-connect.ai
@@ -42,6 +42,7 @@ brennholzhandelgerhold.com
 brennholzullrich.com
 brennstoffemokstat.shop
 brettspielmeister.shop
+brikettsdirekt.de
 bubelles.com
 campinglagea.com
 casualtry.de
@@ -75,6 +76,7 @@ edlightberlin.de
 einstefeg.shop
 electronics-meichelbock.com
 elektrocenters.de
+elektrovento.de
 energiehofvahle.de
 engelhardt-holzhandlung.de
 ergokinder.de
@@ -139,6 +141,7 @@ heizoel-klassisch.com
 heizoel-online.com
 hej-sanni-herne.de
 helvaron.shop
+henntechnik.de
 herzstueckkueche.de
 heudorfer-fahrradladen.de
 hewil-heizung.de
@@ -217,6 +220,7 @@ msw-handel.de
 mynhusnc.shop
 ndb-shop.com
 neoteq-one.com
+netorial.fr
 netzpro.shop
 netzpunkt.myshopify.com
 netzwerkdirekt.de
@@ -297,7 +301,6 @@ swabytec24.de
 taotdzhi.shop
 tawagold.com
 tawagold.store
-teichpoint.live
 telesgo.shop
 tkmatt.com
 tom-trailer.com
@@ -311,7 +314,6 @@ ufheimwerker-de.com
 ulvenz-ki.io
 uqsjmnnr.shop
 urbanfashia.com
-vanessamaishop.de
 vanessas-kreativstueble.de
 varileoutdoors.shop
 variloshop.shop
@@ -330,7 +332,6 @@ waldflamma.com
 warmeholz.com
 waschmaschinenanschluss.hamburg
 watch-zorlu.de
-weinlandhub.com
 werkelio.de
 werksrader24.de
 werksraeder-24.de
