@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-22
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-23
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 1tab.de
 ai-connect.ai
@@ -24,7 +24,6 @@ bauhauuss.de
 beliebteapotheken.com
 bellaro-store.de
 berger-brennstoffe.com
-bgmbgroupe.com
 bikeservice-store.com
 bikestock-shop.de
 biokontor.shop
@@ -173,6 +172,7 @@ kfzdaten24.de
 kickhoodies.de
 kiezstoff.shop
 kinzel-versand.de
+kleiderschatz.com
 klein-brennstoffe.com
 kleinaberfein-jessi.de
 klimaanlageportal.de
@@ -271,7 +271,6 @@ saspromordi.com
 scandiwarm.com
 scarmoda.com
 schnurrbande.shop
-schuhe.live
 selfsurprise-bremen.de
 shedrow.myshopify.com
 shop.brennholzhartig.de
@@ -288,13 +287,13 @@ srcrqycw.shop
 stahlprofi24.com
 starkg.de
 stg-beratung.de
-stiefelwerkstatt.shop
 store.corvinexo.com
 store.kingslora.com
 store.newset.org
 store.ppdut.net
 store.woodgroven.com
 strollerstepbase.com
+sturmius-dehm-brennholz.de
 stylemarketz.com
 swabytec24.com
 swabytec24.de
@@ -302,6 +301,7 @@ taotdzhi.shop
 tawagold.com
 tawagold.store
 telesgo.shop
+thio-store.com
 tkmatt.com
 tom-trailer.com
 torivano.shop
@@ -311,6 +311,7 @@ trelvosyssarl.com
 tryhgi.shop
 twinlaze.store
 ufheimwerker-de.com
+uhland-tools.com
 ulvenz-ki.io
 uqsjmnnr.shop
 urbanfashia.com
@@ -348,7 +349,6 @@ xo-solution.fr
 ykuutlgc.shop
 zalurexen.com
 zauberbeam.de
-zenpa.shop
 zeraphino.com
 zmppt.com
 zovrilo.com
