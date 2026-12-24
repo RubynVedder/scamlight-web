@@ -4,9 +4,9 @@
 
 ## 🎬 Video
 
-[![ScamLight in action – watch the video](https://img.youtube.com/vi/gFjKjQpw49U/hqdefault.jpg)](https://youtu.be/gFjKjQpw49U)
+[![ScamLight in action – watch the video](https://img.youtube.com/vi/pBsVIlWOfL8/hqdefault.jpg)](https://youtu.be/pBsVIlWOfL8)
 
-**ScamLight in action (1:53):** 5 checks, red or green – live protection in the browser and checking by screenshot with the phone held sideways: https://youtu.be/gFjKjQpw49U
+**ScamLight in action (1:53):** 5 checks, red or green – live protection in the browser and checking by screenshot with the phone held sideways: https://youtu.be/pBsVIlWOfL8
 
 ## 📲 Download
 
