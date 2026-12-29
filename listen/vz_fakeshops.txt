@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-28
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-29
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 1tab.de
 ai-connect.ai
@@ -120,6 +120,7 @@ grillhausug.com
 grinmeup.shop
 grocery-awholesale.shop
 grondberg.de
+gruenliva.de
 handyheldenshop.de
 hanse-treuhand.com
 hanseatischercontainerservicegmbh.de
@@ -193,7 +194,6 @@ kuzvdlc.com
 lanigo.de
 lanyera.com
 laserie50.com
-leagpellts.de
 leisewind.com
 leydan.nl
 lidlrabatt.com
