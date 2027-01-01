@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2026-12-31
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2027-01-01
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 1tab.de
 ai-connect.ai
@@ -7,7 +7,6 @@ albuni-24.de
 allbaushop.com
 ancientcoinjournal.com
 arueci.com
-ascherslebener-holzhandel.de
 atheim.de
 auktionshaus-reichmann.de
 ausdemhaeuschen-garbsen.de
@@ -19,7 +18,6 @@ b-chauffage.de
 bacharmohamed.com
 balkonstrim.com
 balkunstrom.com
-bauer-brennstoffe.com
 bauhauuss.de
 beliebteapotheken.com
 bellaro-store.de
@@ -29,17 +27,12 @@ bikestock-shop.de
 biokontor.shop
 bk-versand.de
 boatpumpzone.com
-borde-brennholzpaulusgmbh.com
-boxtrail.de
 bravoonex.shop
 bremfeldkredit-kredit.de
-brennholz-hans.de
 brennholzangebot.com
-brennholzbredemeier.com
 brennholzdesign-hendungen.de
 brennholzhandelgerhold.com
 brennholzullrich.com
-brennstoffemokstat.shop
 brettspielmeister.shop
 brikettsdirekt.de
 bubelles.com
@@ -59,10 +52,8 @@ cowboy-brothers.de
 cravhaus.myshopify.com
 crimelawyer.de
 dankers-containers.de
-datenfin.de
 dc-versand.de
 de-leipzig.de
-de.novintra.shop
 de.plantiter.shop
 delvaxor.shop
 denuppad.com
@@ -80,7 +71,6 @@ energiehofvahle.de
 engelhardt-holzhandlung.de
 ergokinder.de
 escooterweltt.de
-eshop.stonebournea.com
 export24-shop.de
 fagusshop.com
 fb-holz.com
@@ -91,25 +81,20 @@ feuer-und-holz.store
 feuerholz-sauerland.com
 feuerholzkiste.de
 filstal-forst-ug.com
-fixardo.de
 flmarkt.de
 forstbetrieb-rau.de
 franke-kaufhaus.de
-frankefahrrad.de
 frischedec.com
 frischedecke.com
 fumotde.de
 funda-mosemann.de
-fwnkeoyt.shop
 gaborschuhe.com
 gamefusioners.com
 garage-autosteve.com
 garantie2ans.com
-gartenexperte24.com
 gartenhandel-poltermann.de
 gartenvero.myshopify.com
 getfuelback.de
-gfadenoaillac.com
 gluecksgriff-wohnen-salzuflen.de
 glutbar.de
 gold-outlet24.com
@@ -120,7 +105,6 @@ grillhausug.com
 grinmeup.shop
 grocery-awholesale.shop
 grondberg.de
-gruenliva.de
 handyheldenshop.de
 hanse-treuhand.com
 hanseatischercontainerservicegmbh.de
@@ -141,7 +125,6 @@ heizoel-genial.com
 heizoel-klassisch.com
 heizoel-online.com
 hej-sanni-herne.de
-helvaron.shop
 henntechnik.de
 herzstueckkueche.de
 heudorfer-fahrradladen.de
@@ -149,7 +132,6 @@ hewil-heizung.de
 holz-josh.de
 holzcoins.com
 holzfeuerjosefus.de
-holzgluck.de
 holzhandelholzhauer.com
 holzhofgmbh.de
 holzpro24.com
@@ -159,7 +141,6 @@ instore-fashion.de
 ixsdwprg.shop
 jcs-technologies.de
 jenrich-holz.de
-johdorbrennholz.com
 joreniva.com
 kaffemaschinen.shop
 kahla-official.com
@@ -179,7 +160,6 @@ kinzel-versand.de
 kleiderschatz.com
 klein-brennstoffe.com
 kleinaberfein-jessi.de
-klimaanlageportal.de
 klimatmas.com
 knuth-architektur.de
 kochmeister.store
@@ -194,6 +174,7 @@ kuzvdlc.com
 lanigo.de
 lanyera.com
 laserie50.com
+leagpellts.de
 leisewind.com
 leydan.nl
 lidlrabatt.com
@@ -202,19 +183,13 @@ luxwaynordic.de
 machinery-technologyeuropeltd.de
 madegsly.com
 mannstasc.com
-market.ashfielden.com
-market.fieldcrofton.com
 market.galeririva.com
-market.glenleigha.com
-market.stonebournea.com
 marktundmahl.de
 matratzeca.com
 mbizsgfm.shop
 mc-werkzeuge-ug.com
 meineebike.shop
 mikarose.shop
-mkkrcwss.shop
-mobel-wahls.shop
 moelders24.de
 moellerbrennholz.de
 morgenwarme.de
@@ -255,12 +230,10 @@ ra-hartmann.org
 rabbce.com
 rad-held.com
 radfit24.com
-radmarkt-schaeler.de
 rautnerwert-ki.io
 rbotik.shop
 rebocas.de
 rebocas.shop
-reynamobel.shop
 riimtex.com
 rogntwxw.shop
 rollopark.com
@@ -289,29 +262,24 @@ stahlprofi24.com
 starkg.de
 stg-beratung.de
 store.corvinexo.com
-store.kingslora.com
 store.newset.org
 store.ppdut.net
-store.woodgroven.com
 strollerstepbase.com
 sturmius-dehm-brennholz.de
 stylemarketz.com
 swabytec24.com
 swabytec24.de
-taotdzhi.shop
 tawagold.com
 tawagold.store
 telesgo.shop
 thio-store.com
 tkmatt.com
-tom-trailer.com
 torivano.shop
 touchedhome.shop
 tqkfdmzj.shop
 trelvosyssarl.com
 tryhgi.shop
 twinlaze.store
-ufheimwerker-de.com
 uhland-tools.com
 ulvenz-ki.io
 uqsjmnnr.shop
@@ -325,7 +293,6 @@ villawuffgmbh.com
 viondeck.de
 vitus-hamburg.de
 voltrevier.de
-volturexa.de
 voltuva.de
 vornelaki.com
 vurida.com
@@ -339,7 +306,6 @@ werksrader24.de
 werksraeder-24.de
 whndiisb.shop
 winzerglueck.com
-wloka-brennholz.de
 wolfgang-amadeus-apotheke-muenchen.de
 wolle-weinreich-muehlhausen.de
 wollewerk.com
