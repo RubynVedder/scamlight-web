@@ -5,10 +5,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 01 Jan 2027 07:35 UTC
-# Version: 2027.0101.0735.06
+# Last modified: 02 Jan 2027 07:35 UTC
+# Version: 2027.0102.0735.15
 # Syntax: Domains (without subdomains)
-# Number of entries: 9677
+# Number of entries: 9691
 #
 trade-republic.acces-online.com
 webtrader.aeratiqos.com
@@ -373,7 +373,6 @@ banking.wsboh.org
 adlsb6996.xleqvu.shop
 fr.xpoken.com
 eshop.yestonby.com
-eu.zooplusclub.com
 01crypto.com
 0el-preiswert-kaufen.de
 10xdealership.com
@@ -785,7 +784,6 @@ apexmaquinariaindustrial.com
 apharmacie.com
 aplamzelte.com
 apo-order-online.com
-apollus24.com
 apotekb213.com
 apotekrx.com
 apotheke-berlin-marzahn.de
@@ -1537,7 +1535,6 @@ boldsports.de
 boltenelion.com
 bonashelonza.com
 bongochat.de
-bongochat.me
 bonnavenegoce.com
 bonnieandbloom.com
 bonsaiexperte.com
@@ -1603,6 +1600,7 @@ brenn-holzinger.at
 brenner-berlin.com
 brennholz-anhaenger.de
 brennholz-brennstoff.com
+brennholz-cazenave.com
 brennholz-forstservice-gilbert.de
 brennholz-friedrich.com
 brennholz-hans.de
@@ -1707,10 +1705,10 @@ bullplay.de
 bundestagssauna.de
 bunniesrabatt.de
 burgmoebel.de
-burritos-hermanos.de
 burtonski.de
 burtonsnowboard.de
 buschorholzbau.ch
+busdorf-handel.com
 busenshop.de
 businessempire.fr
 buyalwansolar.shop
@@ -1757,6 +1755,7 @@ cali-ljekarna.com
 calidagermany.com
 calishop.de
 calmivory.com
+calorlenastore.com
 caloubois.com
 cameogmbh.de
 cameragearshop.de
@@ -1922,6 +1921,7 @@ cheska-lekarna.com
 chicandgo.com
 chiemgaupellets.com
 childeducationalshop.com
+chimballsas.com
 chinaworldnewstoday.com
 chinesecanadianvoice.ca
 chippewa--boots.com
@@ -2022,7 +2022,6 @@ comexpartners.com
 comfastwifi.com
 comfie.de
 comfitunderwear-suomi.com
-comfyure.com
 comicpickshop.com
 commedesgarconsstore.de
 commercewealth.com
@@ -2188,6 +2187,7 @@ d2-si.fr
 dablement.com
 dach-remscheid.de
 dachbet-casino-online.de
+dachcamp.shop
 dachfensterwartung.de
 dachpavillon.com
 dachsonne.com
@@ -2370,6 +2370,7 @@ denuvostore.com
 depierone.com
 depot-official-store.com
 depoz.company
+deppe-brennholz.com
 der-einblick.de
 der-reiseexperte.de
 der-schnapsstodlsale.com
@@ -2389,7 +2390,6 @@ dermavitalglow.com
 derrichtigeort.com
 dertagesreport.com
 dertagesspiegel.com
-dervixline.com
 desharkhelme.com
 designatshop.com
 designdecor.store
@@ -2632,6 +2632,7 @@ dystopiangaming.com
 dztraktoren.de
 dzzle.de
 e-bikehandel.de
+e-bikeholding.com
 e-bikeholding.de
 e-bikermarkt.de
 e-bikesmkgmbh.com
@@ -2692,6 +2693,7 @@ ecomtrade24.com
 econicosus.de
 economix.io
 ecooflow.shop
+ecopellets-dimerte.com
 ecoreichholz.com
 ecs-solutions.net
 ecstasy-baby.net
@@ -2797,6 +2799,7 @@ elektrokessmarkt.de
 elektrokueche.de
 elektromedis.com
 elektronikdesigner.de
+elektronikgmbh.de
 elektronikoutlet.com
 elektronikshopping.com
 elektronio.de
@@ -2867,6 +2870,7 @@ eniam.com
 ennsbrunn.at
 enoughstuff.at
 enriquetomasshop.shop
+entrepotservajean.com
 enzomorelli.de
 eolatetuko.shop
 eouqregk.shop
@@ -3575,7 +3579,6 @@ gelvibe.de
 gemeinderosengarten.de
 geminiomnigenerator.com
 gemoneo.com
-genericeupills.com
 generika-original.com
 generika-profi.shop
 genialbau.com
@@ -3699,7 +3702,6 @@ gladiatorzoo.com
 glaeubigerid.de
 glaeubigerid-portal.de
 glamkit.shop
-glanzlampen.com
 glanzschuh.com
 glasermodehaus.de
 glassybabyofficial.shop
@@ -3772,7 +3774,6 @@ goldhandel-testsieger.de
 goldira.wiki
 goldkauf-web.de
 goldman-capital.com
-goldofficemaster.com
 goldpromocoes.com
 goldshopsejahtera.com
 goldstern-elektro.com
@@ -4320,6 +4321,7 @@ holzhandelpolen.de
 holzhausenug.de
 holzheiz.com
 holzjosh.de
+holzkaminor.de
 holzkerssenbrock.de
 holzklima.de
 holzkohler.com
@@ -4603,6 +4605,7 @@ investixcrypto.com
 investly-explained.com
 investmaza.com
 investmentswiss.com
+investproai.fr
 invexxia.com
 ioneebeauty.com
 iovyshop.com
@@ -4659,6 +4662,7 @@ izidiscount.com
 iziwallet.io
 jackjonesbootmaker.com
 jackwolfskinoutletdeutschland.de
+jadrelzena.com
 jagdschwestern.de
 jagute.de
 janinahfashionstore.com
@@ -4771,7 +4775,6 @@ juntacomercialleiloeiros.com
 justrader.com
 jutbhcv.shop
 juwelierkunst.de
-juzjtvud.shop
 jywym.com
 jyxzuas.shop
 k-apotheke.de
@@ -4813,6 +4816,7 @@ kagokamin.de
 kahlade.com
 kahmannskaffee.de
 kahrmannsown.de
+kainachtal.com
 kaioland.com
 kaisermarkt.com
 kaiserstuhl-exotengarten.de
@@ -4935,6 +4939,7 @@ kashkeman-handel.de
 kasynaonlineranking.net
 kathewohlfahrt-de.com
 katzende.de
+katzenweltde.com
 katzenweltde.de
 katzenzeithavelland.de
 kaufdeinfenster.de
@@ -5498,6 +5503,7 @@ love-roses.com
 loveideaet.click
 loveisfreedomstore.com
 loveknitzab.click
+lovelyiqar.click
 lovethefleamarket.com
 loveylvioa.com
 lovingtanonline.com
@@ -5605,7 +5611,6 @@ malawitreff.de
 maldivestravelform.com
 malekstoreksa.com
 malentestheaterpalast.de
-malergeschaft.com
 mallorca-holidayhomes.com
 mallorca-partner.com
 mallorcaburger.de
@@ -5660,6 +5665,7 @@ markeat.net
 markenboss.de
 market2trade.com
 marketbarogmbh.de
+marketct.com
 marketing-research.net
 marketoptions.com
 markets-capital.com
@@ -5768,6 +5774,7 @@ meforys.com
 mega-meigaomei-online.com
 megacix.com
 megadealsss.shop
+megafliesen24.de
 megahandel.shop
 megahood.de
 megapari-online.de
@@ -5964,6 +5971,7 @@ mobelwohnen.com
 mobetrix.com
 mobile-nautik.com
 mobile-wellnessoase.de
+mobileakku.com
 mobilefusspflegerega.de
 mobilephonelocator.net
 mobilerheizungen.de
@@ -6252,6 +6260,7 @@ nattelle.com
 natur-brennholz.de
 naturacare360.com
 naturaflame.com
+naturboischauffage.fr
 naturelabs.store
 naturenergie.shop
 naturpurshop.com
@@ -6328,6 +6337,7 @@ nexonmarkets.com
 nexsource.de
 next-neu.de
 nextbinary.com
+nextchain.at
 nexusbids.com
 nexussolaraus.com
 nexuswebshop.com
@@ -6362,7 +6372,6 @@ nobulprojectnederland.me
 nochesolar.com
 noctiviostore.com
 nogentais.finance
-nookgobay.com
 nookhavenz.com
 nord-hand.com
 nordbeinordost.de
@@ -6407,7 +6416,6 @@ novaoutletshopcheckouts.site
 novaoutletshopsecured.xyz
 novaprimemarkets.ltd
 novator-consulting.com
-novavitalia.de
 noventaway.com
 noveraxcapital.com
 novestas.de
@@ -6648,6 +6656,7 @@ orcaslicers.co
 orchidblazebeauty.com
 orchidnailpooler.com
 ordercarecenter.shop
+orderrxstore.com
 orderumbrella.com
 ordinarybarbershop.com
 oreahome.de
@@ -6977,6 +6986,7 @@ polenetasche.de
 polluxer.com
 polska-ed.com
 polstersofa.com
+polygor.de
 poodlestoresaigon.com
 pool-shop-de.com
 pooladmins.com
@@ -6984,7 +6994,6 @@ poolchlorrabatt.com
 poolcleaningfortmyersfl.com
 pooldayshop.shop
 pooldealsus.com
-poolfreunde.com
 poolheaterpump.com
 poollogin.com
 poolsaunasupply.com
@@ -7044,6 +7053,7 @@ priceslash.shop
 pridesaunaclub.com
 prima-sport.de
 primalekarna.com
+primavo24.de
 prime-analytics.de
 prime-deutschland.com
 prime-smog.com
@@ -7072,7 +7082,6 @@ procyclist.de
 prodiviagroup.com
 produceshop.de
 produit-structure.com
-prof-vet.com
 profi-entruempelung.at
 profibikes.de
 profibrennde.com
@@ -7114,6 +7123,7 @@ pumacredit.de
 pumafi.com
 pumpenprofi365.com
 pun168-online.com
+punchfitco.store
 pundmannshop.de
 punkcase.com
 punkravestore.de
@@ -7133,7 +7143,6 @@ pzierxic.shop
 q-bittorrent.cn
 qavelo.com
 qcificspez.club
-qidjrsgroup.shop
 qilmavo.com
 qinero.com
 qmuwvsgw.shop
@@ -7220,7 +7229,6 @@ raetzmodellbau.de
 ragwearaustria.com
 rainer-baumarkt.de
 rainer-wunderlich.shop
-raisefx.com
 rakaa24.de
 ramo-investezza.com
 ranari.de
@@ -7531,6 +7539,7 @@ safebestar.shop
 safebikesa.com
 safefin.org
 safenordicsolutions.com
+safetyundwork.com
 safewayus.com
 sagemaster.io
 sagewerkdumler.com
@@ -7610,6 +7619,7 @@ satona.de
 sattelstutzen.com
 satzteile.de
 saubereautoteile.com
+saugerauto.com
 sauna4home.de
 saunajctoydrive.org
 saunakabine.ch
@@ -7672,6 +7682,7 @@ schoeppe-heizoel.de
 schoneswetter.de
 schraderbilliger.com
 schraubenhub.de
+schrauberp.com
 schrebergarten-finden.de
 schreibwarenbecker.de
 schuhehoka.de
@@ -7902,6 +7913,7 @@ skgartenbau.de
 skijakke.com
 skik2.de
 skims-suomi.com
+skimspolska.pl
 skimsromania.com
 skimss.at
 skimssuomi.com
@@ -8145,7 +8157,6 @@ squarexchange.com
 squeezetoys.de
 srmsaleskpi.com
 srprisk.com
-srylab.bio
 sslzertifikatkaufen.de
 ssrbjc.org
 stabileersatzteile.com
@@ -8182,6 +8193,7 @@ start-developing.de
 start-ledger.at
 startmarkets.com
 startoptions.com
+startrade.co
 stationeryoptimal.com
 stattkaffeegottesdienst.de
 statz-haushaltprodukte.de
@@ -8532,7 +8544,6 @@ theexpressnewstoday.com
 thefxleads.com
 thegentlemenstore.de
 thegoels.net
-thehealthyrituals.shop
 theheraldnewstoday.com
 thehickorygolfer.com
 theindependentnewstoday.com
@@ -8695,6 +8706,7 @@ topfahrradzubehor.com
 topfastorder.com
 topgartenservice.de
 topgastronomie.com
+topgear.to
 topheizlosungen.com
 tophoven-teilekfz.de
 topillstore.com
@@ -8807,6 +8819,7 @@ trendgardinen.de
 trendsdelight.com
 trenessshop.de
 tresorbit.com
+treubiss.shop
 treuhand-cologne.de
 treuhand-consulta.de
 trgartenservice.de
@@ -8938,6 +8951,7 @@ uniqlosuomioutlet.com
 unirockgestion.com
 unisaschuheoutlet.de
 unitechnica.com
+unitednudesale.com
 universeshop.eu
 universjouets.com
 unlockhere.com

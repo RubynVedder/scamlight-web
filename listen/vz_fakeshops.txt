@@ -1,4 +1,4 @@
-# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2027-01-01
+# Fake-Shop-Warnungen der Verbraucherzentralen (https://warnung.fakeshop-finder.de/), Stand 2027-01-02
 # Erzeugt mit scripts/build_vz_list.py – nicht von Hand bearbeiten.
 1tab.de
 ai-connect.ai
@@ -174,7 +174,6 @@ kuzvdlc.com
 lanigo.de
 lanyera.com
 laserie50.com
-leagpellts.de
 leisewind.com
 leydan.nl
 lidlrabatt.com
@@ -300,6 +299,7 @@ waldflamma.com
 warmeholz.com
 waschmaschinenanschluss.hamburg
 watch-zorlu.de
+weinlandhub.com
 wellness-kabinen.de
 werkelio.de
 werksrader24.de
